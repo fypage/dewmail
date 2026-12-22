@@ -3,7 +3,7 @@
 name = "dewmail"
 main = "src/index.js"
 compatibility_date = "2026-12-01"
-workers_dev = true
+workers_dev = false
 
 routes = [
   { pattern = "dew.example.com", custom_domain = true }

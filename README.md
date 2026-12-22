@@ -81,7 +81,8 @@ npx wrangler deploy
 
 | 配置 | 说明 |
 |---|---|
-| `routes = [{ pattern = "dew.example.com", custom_domain = true }]` | 给 Worker 绑定的自定义域名；删掉则只用 `*.workers.dev` |
+| `routes = [{ pattern = "dew.example.com", custom_domain = true }]` | 给 Worker 绑定的自定义域名；删掉则改设 `workers_dev = true` 走 `*.workers.dev` |
+| `workers_dev = false` | 默认不开放 `*.workers.dev` 子域，只从自己的域名访问 |
 | `[[d1_databases]] database_id` | 第 1 步返回的 D1 数据库 ID |
 | `[vars] DEFAULT_DOMAIN` | 首次启动自动写入域名池的域名（只写一次，由 `meta` 表标记） |
 | `[vars] DEFAULT_TTL` | 默认 TTL 秒数，默认 `600`（10 分钟） |
