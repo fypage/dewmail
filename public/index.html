@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#F7F8F4">
+  <title>露水信箱 · 收件台</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body data-view="inbox">
+  <div class="app">
+    <aside class="sidebar" aria-label="主导航">
+      <a class="brand" href="#/inbox" aria-label="露水信箱 首页">
+        <svg class="logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 3.2c3.2 3.6 5.8 6.7 5.8 10a5.8 5.8 0 0 1-11.6 0c0-3.3 2.6-6.4 5.8-10Z"/>
+          <path d="M9.5 13.7c.2 1.6 1.3 2.7 2.9 3"/>
+        </svg>
+        <span class="brand-name">露水信箱</span>
+      </a>
+      <nav class="nav" aria-label="侧栏导航">
+        <a class="nav-item" href="#/inbox" data-nav="inbox">收件台</a>
+        <a class="nav-item" href="#/history" data-nav="history">历史地址</a>
+        <a class="nav-item" href="#/domains" data-nav="domains">域名</a>
+        <a class="nav-item" href="#/settings" data-nav="settings">设置</a>
+      </nav>
+      <p class="sidebar-foot">邮件 10 分钟后自动销毁</p>
+    </aside>
+
+    <header class="mobile-bar">
+      <a class="brand" href="#/inbox" aria-label="露水信箱 收件台">
+        <svg class="logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 3.2c3.2 3.6 5.8 6.7 5.8 10a5.8 5.8 0 0 1-11.6 0c0-3.3 2.6-6.4 5.8-10Z"/>
+          <path d="M9.5 13.7c.2 1.6 1.3 2.7 2.9 3"/>
+        </svg>
+        <span class="brand-name">露水信箱</span>
+      </a>
+      <button class="text-btn" id="mobile-back" type="button">返回</button>
+    </header>
+
+    <nav class="mobile-tabs" aria-label="移动端导航">
+      <a href="#/inbox" data-nav="inbox">收件台</a>
+      <a href="#/history" data-nav="history">历史地址</a>
+      <a href="#/domains" data-nav="domains">域名</a>
+      <a href="#/settings" data-nav="settings">设置</a>
+    </nav>
+
+    <main id="main" class="main" tabindex="-1"></main>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js"></script>
+</body>
+</html>

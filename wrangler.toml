@@ -1,0 +1,25 @@
+# 露水信箱 DewMail — Cloudflare Worker 配置
+# 部署前按自己的账号修改：routes 的域名、[[d1_databases]] 的 database_id、[vars] 的 DEFAULT_DOMAIN
+name = "dewmail"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+routes = [
+  { pattern = "dew.example.com", custom_domain = true }
+]
+
+[vars]
+DEFAULT_DOMAIN = "example.com"
+DEFAULT_TTL = "600"
+DEMO = "1"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "dewmail"
+database_id = "cd623de9-5e40-4776-8e0e-38834d20987e"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = true

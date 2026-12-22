@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12211B">
+  <title>露水信箱 · 运营台</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/admin.css">
+</head>
+<body>
+  <div class="admin-app">
+    <aside class="a-side">
+      <div class="a-brand">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 3.2c3.2 3.6 5.8 6.7 5.8 10a5.8 5.8 0 0 1-11.6 0c0-3.3 2.6-6.4 5.8-10Z"/>
+          <path d="M9.5 13.7c.2 1.6 1.3 2.7 2.9 3"/>
+        </svg>
+        <div class="a-brand-text">
+          <strong>露水信箱</strong>
+          <span>运营台</span>
+        </div>
+      </div>
+      <nav class="a-nav" aria-label="运营台导航">
+        <a href="#/overview" data-nav="overview">总览</a>
+        <a href="#/domains" data-nav="domains">域名池</a>
+      </nav>
+      <a class="a-side-link" href="/">← 返回前台</a>
+      <p class="a-side-foot">生产环境 · Cloudflare Workers</p>
+    </aside>
+    <main id="a-main" class="a-main">
+      <div class="a-inner"><div class="a-loading">加载中…</div></div>
+    </main>
+  </div>
+
+  <div id="login" class="login-mask" hidden>
+    <form id="login-form" class="login-card">
+      <h1>运营台登录</h1>
+      <p>输入后台令牌（Worker 的 <code>ADMIN_TOKEN</code> 密钥）。</p>
+      <input id="login-token" type="password" autocomplete="off" placeholder="后台令牌" aria-label="后台令牌" required>
+      <p id="login-error" class="login-error" role="alert"></p>
+      <button class="a-btn a-btn-primary" type="submit">进入运营台</button>
+    </form>
+  </div>
+
+  <div id="a-toast" class="a-toast" role="status" aria-live="polite"></div>
+  <script src="/admin.js"></script>
+</body>
+</html>
